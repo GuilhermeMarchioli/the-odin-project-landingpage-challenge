@@ -1,0 +1,132 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color_darkback: #1F2937;
+    --color_back1: #E5E7EB;
+    --logo_text: #F9FAF8;
+    --text_1: #F9FAF8;
+    --text_2: #E5E7EB;
+    --text_3: #1F2937;
+    --text_4: #1F2937;
+    --button_background: #3882F6;
+}
+
+/* TABLET VIEWS */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    
+    /* HEADER */
+    header {
+        justify-content: space-between;
+        padding: 20px;
+    }
+
+    header h2{
+        font-size: 22px;
+        padding: 10px;
+        margin: 0px;
+    }
+
+    header nav {
+        margin: 0px;
+    }
+
+    section#hero {
+        justify-content: center;
+        align-items: center;
+        padding: 15px;
+        padding-bottom: 45px;
+        flex-direction: column;
+        flex-flow: wrap;
+        text-align: center;
+        margin: auto;
+    }
+
+    section#hero article {
+        margin: 0px;
+        padding: 20px;
+        margin: auto;
+    }
+
+    section#hero article p {
+        padding: 15px;
+    }
+
+    section#hero div {
+        margin: auto;
+    }
+}
+
+
+/* PHONE VIEWS */
+@media screen and (max-width: 767px) {
+    
+    header {
+        flex-flow: wrap;
+        flex-direction: column;
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    header h2 {
+        padding: 0px;
+        margin: 0px;
+        text-align: center;
+    }
+
+    header nav {
+        padding: 0px;
+        margin: auto;
+    }
+
+
+    section#hero {
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    section#hero article {
+        padding: 10px;
+        margin: 0;
+        font-size: 1em;
+    }
+
+    section#hero article h1 {
+        font-size: 1.7em;
+    }
+
+    section#hero article p {
+        padding: 5px;
+        font-size: 0.8em;
+        max-width: 80%;
+    }
+
+    section#hero div {
+        display: block;
+        width: 100%;
+        margin: auto;
+        margin-right: 100px;
+        justify-self: center;
+        align-self: center;
+    }
+
+    section#quote h2 {
+        font-size: 1.2em;
+        max-width: 90%;
+    }
+
+    section#call-to-action article {
+        flex-direction: column;
+        flex-flow: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+}
