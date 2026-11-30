@@ -184,3 +184,33 @@ section#random article aside div {
 section#random article aside p {
     color: var(--text_4);
 }
+
+/* SECTION QUOTE */
+section#quote {
+    padding: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    text-align: justify;
+    background-color: #e5e7eb;
+}
+
+section#quote h2 {
+    font-size: 25px;
+    width: 750px;
+    text-align: justify;
+    flex-flow: wrap;
+    color: var(--text_3);
+    font-weight: normal;
+    font-style: italic;
+}
+
+section#quote strong {
+    width: 50%;
+    text-align: end;
+    margin: 20px;
+}
+
+/* Call to action button */
