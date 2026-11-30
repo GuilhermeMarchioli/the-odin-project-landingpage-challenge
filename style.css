@@ -214,3 +214,19 @@ section#quote strong {
 }
 
 /* Call to action button */
+section#call-to-action {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+section#call-to-action article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--button_background);
+    padding: 35px;
+    color: var(--text_2);
+}
